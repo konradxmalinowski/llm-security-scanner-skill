@@ -29,19 +29,19 @@ contains more than one `SKILL.md`.
 
 | | Claude Code | Gemini CLI | Codex / ChatGPT | Generic |
 |---|---|---|---|---|
-| Agent Skills (`SKILL.md`) | ✅ native | ✅ native | ✅ native | ✅ if supported |
-| Reads `.agents/skills/` | ✅ | ✅ (alias, higher precedence) | ✅ (primary) | - |
-| Progressive disclosure | ✅ | ✅ | ✅ | ✅ |
-| Bundled scripts | ✅ | ✅ | ✅ | needs shell |
-| Plugin/extension package | ✅ `plugin.json` | ✅ `gemini-extension.json` | ❌ none exists | ❌ |
-| Marketplace | ✅ `marketplace.json` | ⚠️ Git URL + public listing | ❌ | ❌ |
-| Slash command | ⚠️ skills preferred | ✅ `commands/*.toml` | ❌ | ❌ |
-| MCP server | ✅ | ✅ | ✅ | ✅ |
-| Declared user settings | ✅ `userConfig` | ✅ `settings` array | ❌ | ❌ |
-| Platform metadata file | - | - | ✅ `agents/openai.yaml` | - |
-| Hooks | ✅ | ✅ | ❌ | ❌ |
+| Agent Skills (`SKILL.md`) | yes native | yes native | yes native | yes if supported |
+| Reads `.agents/skills/` | yes | yes (alias, higher precedence) | yes (primary) | - |
+| Progressive disclosure | yes | yes | yes | yes |
+| Bundled scripts | yes | yes | yes | needs shell |
+| Plugin/extension package | yes `plugin.json` | yes `gemini-extension.json` | no none exists | no |
+| Marketplace | yes `marketplace.json` | partial Git URL + public listing | no | no |
+| Slash command | partial skills preferred | yes `commands/*.toml` | no | no |
+| MCP server | yes | yes | yes | yes |
+| Declared user settings | yes `userConfig` | yes `settings` array | no | no |
+| Platform metadata file | - | - | yes `agents/openai.yaml` | - |
+| Hooks | yes | yes | no | no |
 
-✅ implemented · ⚠️ implemented with a caveat below · ❌ no platform equivalent exists
+implemented · implemented with a caveat below · no platform equivalent exists
 
 ## Claude Code - fully native
 

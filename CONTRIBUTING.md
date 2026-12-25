@@ -73,8 +73,8 @@ CI fails if `platforms/generic/tools.json` drifts from the server's definitions.
 5. Update the matrix in `docs/PLATFORMS.md`, including what the platform does **not**
    support.
 
-Do not claim support that is not implemented and tested. An honest ❌ with a reason is
-worth more than an optimistic ✅.
+Do not claim support that is not implemented and tested. An honest with a reason is
+worth more than an optimistic .
 
 ## Commits and releases
 

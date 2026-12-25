@@ -10,6 +10,7 @@ fails if the committed file no longer matches, which is what keeps them in step.
 from __future__ import annotations
 
 import asyncio
+import inspect
 import json
 import sys
 from pathlib import Path
@@ -46,7 +47,7 @@ async def _collect() -> list[dict[str, object]]:
                 "type": "function",
                 "function": {
                     "name": tool.name,
-                    "description": (tool.description or "").strip(),
+                    "description": inspect.cleandoc(tool.description or ""),
                     # mcp 2.x exposes `input_schema`; 1.x used `inputSchema`.
                     "parameters": getattr(tool, "input_schema", None)
                     or getattr(tool, "inputSchema", {}),
